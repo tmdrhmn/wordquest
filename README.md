@@ -1,4 +1,4 @@
-# WordQuest Project
+# WordQuest
 
 An offline desktop WordQuest game for Windows, written in C++ with Qt 6 Widgets and CMake.
 
