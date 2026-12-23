@@ -115,4 +115,4 @@ To reset statistics, close the game and delete the statistics file in that folde
 ## Running on another Windows computer
 
 Run `windeployqt` (found in the Qt `bin` folder of your kit) on the built `.exe` to collect
-the Qt DLLs, then copy the whole folder, including `answers.txt` and `valid_words.txt`.
+the Qt DLLs, then copy the whole folder, including `answers.txt` and `valid_words.txt`.)
