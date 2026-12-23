@@ -73,15 +73,6 @@ WordQuestProject/
     |-- manual_test_checklist.txt
 ```
 
-## Who owns what
-
-| Member | Role | Files |
-|---|---|---|
-| Madhusudan Biswas | Team leader, setup, integration | `CMakeLists.txt`, `main.cpp`, `README,.md`,`Game/game.*` |
-| Jarin Afroz | Game rules and core logic | , `Game/wordchecker.*`, `Game/wordmanager.*` |
-| Arshadul Wahab Akib | Qt graphical user interface | `UI/mainwindow.h`, `.cpp`, `.ui` |
-| Al Zahir Rifat | Files, statistics, testing | `Storage/filemanager.*`, `Data/*.txt`, `Tests/*` |
-|ZM Tahmid Rahman |Login page storage|`Storage/profilemanager.*`
 ## Where data is stored
 
 - **Word lists** (`answers.txt`, `valid_words.txt`): kept in the `Data/` folder in the source.
