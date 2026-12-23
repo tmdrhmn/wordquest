@@ -116,8 +116,3 @@ To reset statistics, close the game and delete the statistics file in that folde
 
 Run `windeployqt` (found in the Qt `bin` folder of your kit) on the built `.exe` to collect
 the Qt DLLs, then copy the whole folder, including `answers.txt` and `valid_words.txt`.
-
-## Backups
-
-No Git is used. Before every milestone, copy the whole project folder and add the date to
-its name, for example `WordQuestProject_2026-11-17`.
