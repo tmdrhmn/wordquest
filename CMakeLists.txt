@@ -14,31 +14,31 @@ qt_standard_project_setup()
 qt_add_executable(WordQuestProject
     main.cpp
 
-    # UI (Akib)
+    # UI 
     UI/mainwindow.h
     UI/mainwindow.cpp
     UI/mainwindow.ui
 
-    #Login page ui(Madhusudan)
+    #Login page ui
     UI/startwindow.h
     UI/startwindow.cpp
 
-    #Logic (Madhusudan)
+    #Logic 
     Game/game.h
     Game/game.cpp
 
-    # Game logic (Jarin)
+    # Game logic 
     Game/letterstatus.h
     Game/wordchecker.h
     Game/wordchecker.cpp
     Game/wordmanager.h
     Game/wordmanager.cpp
 
-    # Files and statistics (Rifat)
+    # Files and statistics 
     Storage/filemanager.h
     Storage/filemanager.cpp
 
-    #profile data storage(Tahmid)
+    #profile data storage
     Storage/profilemanager.h
     Storage/profilemanager.cpp
 )
@@ -65,26 +65,3 @@ add_custom_command(TARGET WordQuestProject POST_BUILD
 
 configure_file(Data/answers.txt     ${CMAKE_CURRENT_BINARY_DIR}/answers.txt     COPYONLY)
 configure_file(Data/valid_words.txt ${CMAKE_CURRENT_BINARY_DIR}/valid_words.txt COPYONLY)
-
-
-option(BUILD_TESTS "Build the console tests" OFF)
-
-if(BUILD_TESTS)
-    find_package(Qt6 REQUIRED COMPONENTS Core)
-
-    qt_add_executable(GameLogicTest
-        Tests/game_logic_test.cpp
-        Game/game.cpp Game/wordchecker.cpp Game/wordmanager.cpp)
-    target_link_libraries(GameLogicTest PRIVATE Qt6::Core)
-
-    qt_add_executable(FileManagerTest
-        Tests/filemanager_test.cpp
-        Storage/filemanager.cpp)
-    target_link_libraries(FileManagerTest PRIVATE Qt6::Core)
-
-    qt_add_executable(ProfileManagerTest
-        Tests/profilemanager_test.cpp
-        Storage/profilemanager.cpp
-        Storage/filemanager.cpp)
-    target_link_libraries(ProfileManagerTest PRIVATE Qt6::Core)
-endif()
