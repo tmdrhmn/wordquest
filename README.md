@@ -69,8 +69,6 @@ WordQuestProject/
 |-- Data/
 |   |-- answers.txt       words that can become the secret answer
 |   |-- valid_words.txt   words accepted as guesses
-|-- Tests/
-    |-- manual_test_checklist.txt
 ```
 
 ## Where data is stored
